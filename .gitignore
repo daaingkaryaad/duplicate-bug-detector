@@ -1,0 +1,16 @@
+.venv/
+.venv/
+.venv312/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+__MACOSX/
+.vscode/
+.env
+.env.*
+!.env.example
+data/
+models/
+*.sqlite3
+*.sqlite3-*
